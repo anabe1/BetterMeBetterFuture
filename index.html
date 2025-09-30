@@ -1,0 +1,190 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>BetterMe, BetterFuture</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+    <header>
+        <div class="header-decoration">
+            <div class="floating-icon icon-1">✨</div>
+            <div class="floating-icon icon-2">🌟</div>
+            <div class="floating-icon icon-3">💫</div>
+        </div>
+        <h1>BetterMe, BetterFuture</h1>
+        <p>Discover your potential and plan your journey</p>
+        <div class="hero-image">
+            <div class="hero-banner">
+                <span class="hero-emoji">🚀</span>
+                <span class="hero-text">Your Journey Starts Here</span>
+                <span class="hero-emoji">🌈</span>
+            </div>
+        </div>
+    </header>
+
+    <main>
+        <!-- Facial Inspiration Engine -->
+        <section class="feature-section" id="facial-inspiration">
+            <div class="section-header">
+                <div class="section-icon">🎭</div>
+                <div>
+                    <h2>🎭 Facial Inspiration Engine</h2>
+                    <p>Upload your photo and discover which inspiring figure you resemble!</p>
+                </div>
+            </div>
+
+            <div class="feature-gallery">
+                <div class="gallery-item">
+                    <div class="gallery-img">👩‍🔬</div>
+                    <span>Marie Curie</span>
+                </div>
+                <div class="gallery-item">
+                    <div class="gallery-img">👨‍💼</div>
+                    <span>Steve Jobs</span>
+                </div>
+                <div class="gallery-item">
+                    <div class="gallery-img">👩‍🎨</div>
+                    <span>Maya Angelou</span>
+                </div>
+                <div class="gallery-item">
+                    <div class="gallery-img">👨‍🎨</div>
+                    <span>Leonardo</span>
+                </div>
+            </div>
+
+            <div class="upload-area">
+                <input type="file" id="photo-upload" accept="image/*" style="display: none;">
+                <div class="upload-placeholder">
+                    <div class="upload-icon">📸</div>
+                    <button onclick="document.getElementById('photo-upload').click()" class="upload-btn">
+                        📸 Upload Photo
+                    </button>
+                </div>
+            </div>
+
+            <div id="inspiration-result" class="result-area" style="display: none;">
+                <div class="match-card">
+                    <img id="matched-image" src="" alt="Matched figure">
+                    <div class="match-info">
+                        <h3 id="matched-name"></h3>
+                        <p id="matched-bio"></p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Career Path Explorer -->
+        <section class="feature-section" id="career-explorer">
+            <div class="section-header">
+                <div class="section-icon">🚀</div>
+                <div>
+                    <h2>🚀 Career Path Explorer</h2>
+                    <p>Enter your dream career and see the path to get there!</p>
+                </div>
+            </div>
+
+            <div class="career-examples">
+                <div class="example-card">
+                    <div class="example-icon">👔</div>
+                    <span>CEO</span>
+                </div>
+                <div class="example-card">
+                    <div class="example-icon">🎨</div>
+                    <span>Designer</span>
+                </div>
+                <div class="example-card">
+                    <div class="example-icon">👩‍⚕️</div>
+                    <span>Doctor</span>
+                </div>
+                <div class="example-card">
+                    <div class="example-icon">💻</div>
+                    <span>Developer</span>
+                </div>
+            </div>
+
+            <div class="input-group">
+                <input type="text" id="career-input" placeholder="e.g., CEO, Designer, Doctor">
+                <button onclick="generateCareerPath()" class="action-btn">Explore Path</button>
+            </div>
+
+            <div id="career-result" class="result-area" style="display: none;">
+                <h3>Your Path to Success</h3>
+                <div id="career-steps" class="steps-container"></div>
+            </div>
+        </section>
+
+        <!-- Parent Planning Assistant -->
+        <section class="feature-section" id="parent-planning">
+            <div class="section-header">
+                <div class="section-icon">🎓</div>
+                <div>
+                    <h2>🎓 Parent Planning Assistant</h2>
+                    <p>Plan your child's educational journey to their dream university!</p>
+                </div>
+            </div>
+
+            <div class="university-showcase">
+                <div class="uni-card">
+                    <div class="uni-logo">🏛️</div>
+                    <span>Harvard</span>
+                </div>
+                <div class="uni-card">
+                    <div class="uni-logo">🔬</div>
+                    <span>MIT</span>
+                </div>
+                <div class="uni-card">
+                    <div class="uni-logo">🌲</div>
+                    <span>Stanford</span>
+                </div>
+                <div class="uni-card">
+                    <div class="uni-logo">📚</div>
+                    <span>Yale</span>
+                </div>
+            </div>
+
+            <div class="education-timeline">
+                <div class="timeline-banner">
+                    <span class="timeline-step">📚 Elementary</span>
+                    <span class="timeline-arrow">→</span>
+                    <span class="timeline-step">🏫 High School</span>
+                    <span class="timeline-arrow">→</span>
+                    <span class="timeline-step">🎓 University</span>
+                </div>
+            </div>
+
+            <div class="input-group">
+                <input type="number" id="child-age" placeholder="Child's age" min="3" max="18">
+                <input type="text" id="target-university" placeholder="Target university (e.g., Harvard, MIT)">
+                <button onclick="generateEducationPath()" class="action-btn">Create Plan</button>
+            </div>
+
+            <div id="education-result" class="result-area" style="display: none;">
+                <h3>Educational Roadmap</h3>
+                <div id="education-steps" class="steps-container"></div>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <div class="footer-decoration">
+            <div class="footer-icon">💝</div>
+            <div class="footer-icon">🌈</div>
+            <div class="footer-icon">🌟</div>
+        </div>
+        <p>&copy; 2024 BetterMe, BetterFuture. Your journey starts here.</p>
+        <div class="success-gallery">
+            <div class="success-icon">🏆</div>
+            <div class="success-icon">🎯</div>
+            <div class="success-icon">💪</div>
+            <div class="success-icon">✨</div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
